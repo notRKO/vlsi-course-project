@@ -1,5 +1,3 @@
-* leaf cells extracted from the take-2 MAGIC layout (layout/mag_t2k60), names <cell>_L
-* pg_L: extracted from layout/mag_t2k60/pg.spice (magic, SCN6M_DEEP, caps incl. coupling)
 .subckt pg_L a b bb pb p gb vdd gnd
 M0 a_76_8h b gnd gnd CMOSN W=9e-07 L=1.8e-07 AD=6.48e-13 AS=1.183e-12 PD=3.24e-06 PS=6.3e-06
 M1 vdd a_36_8h pb vdd CMOSP W=2.61e-06 L=1.8e-07 AD=2.219e-12 AS=1.409e-12 PD=9.9e-06 PS=6.3e-06
@@ -48,7 +46,6 @@ C31 b gnd 0.98f
 C32 vdd gnd 7.85f
 .ends pg_L
 
-* tgms_d_L: extracted from layout/mag_t2k60/tgms_d.spice (magic, SCN6M_DEEP, caps incl. coupling)
 .subckt tgms_d_L d clk q qb vdd gnd
 M0 a_53_98h clk gnd gnd CMOSN W=6.3e-07 L=1.8e-07 AD=3.402e-13 AS=2.657e-12 PD=2.34e-06 PS=1.404e-05
 M1 vdd a_33_68h q vdd CMOSP W=2.07e-06 L=1.8e-07 AD=3.467e-12 AS=1.118e-12 PD=1.638e-05 PS=5.22e-06
@@ -133,7 +130,6 @@ C57 a_33_68h gnd 1.94f
 C58 vdd gnd 10.86f
 .ends tgms_d_L
 
-* tgms_c_L: extracted from layout/mag_t2k60/tgms_c.spice (magic, SCN6M_DEEP, caps incl. coupling)
 .subckt tgms_c_L d clk q qb vdd gnd
 M0 a_46_148h clk a_28_135h gnd CMOSN W=1.26e-06 L=1.8e-07 AD=7.452e-13 AS=1.328e-12 PD=3.96e-06 PS=7.2e-06
 M1 vdd a_33_68h a_28_135h vdd CMOSP W=1.53e-06 L=1.8e-07 AD=4.309e-12 AS=1.571e-12 PD=1.962e-05 PS=8.1e-06
@@ -226,7 +222,6 @@ C64 a_33_68h gnd 1.54f
 C65 vdd gnd 10.86f
 .ends tgms_c_L
 
-* oai21_g_L: extracted from layout/mag_t2k60/oai21_g.spice (magic, SCN6M_DEEP, caps incl. coupling)
 .subckt oai21_g_L a b c y vdd gnd
 M0 a_46_125h b y vdd CMOSP W=2.43e-06 L=1.8e-07 AD=1.75e-12 AS=1.474e-12 PD=6.3e-06 PS=6.3e-06
 M1 a_36_8h a y gnd CMOSN W=9e-07 L=1.8e-07 AD=1.134e-12 AS=4.86e-13 PD=6.12e-06 PS=2.88e-06
@@ -254,7 +249,6 @@ C16 a gnd 0.44f
 C17 vdd gnd 4.84f
 .ends oai21_g_L
 
-* nor2_p_L: extracted from layout/mag_t2k60/nor2_p.spice (magic, SCN6M_DEEP, caps incl. coupling)
 .subckt nor2_p_L a b y vdd gnd
 M0 y b gnd gnd CMOSN W=4.5e-07 L=1.8e-07 AD=3.24e-13 AS=4.86e-13 PD=2.34e-06 PS=3.96e-06
 M1 vdd a a_36_133h vdd CMOSP W=1.71e-06 L=1.8e-07 AD=9.234e-13 AS=1.231e-12 PD=4.5e-06 PS=4.86e-06
@@ -272,7 +266,6 @@ C8 b gnd 0.47f
 C9 vdd gnd 4.23f
 .ends nor2_p_L
 
-* oai21_c1_L: extracted from layout/mag_t2k60/oai21_c1.spice (magic, SCN6M_DEEP, caps incl. coupling)
 .subckt oai21_c1_L a b c y vdd gnd
 M0 a_46_128h b y vdd CMOSP W=2.16e-06 L=1.8e-07 AD=1.555e-12 AS=1.361e-12 PD=5.76e-06 PS=5.76e-06
 M1 y a vdd vdd CMOSP W=1.08e-06 L=1.8e-07 AD=0 AS=1.75e-12 PD=0 PS=8.64e-06
@@ -300,7 +293,6 @@ C16 a gnd 0.43f
 C17 vdd gnd 4.84f
 .ends oai21_c1_L
 
-* aoi21_c_L: extracted from layout/mag_t2k60/aoi21_c.spice (magic, SCN6M_DEEP, caps incl. coupling)
 .subckt aoi21_c_L a b c y vdd gnd
 M0 y a gnd gnd CMOSN W=6.3e-07 L=1.8e-07 AD=7.938e-13 AS=1.021e-12 PD=3.96e-06 PS=5.94e-06
 M1 a_36_132h c vdd vdd CMOSP W=1.8e-06 L=1.8e-07 AD=2.268e-12 AS=1.296e-12 PD=9.72e-06 PS=5.04e-06
@@ -328,7 +320,6 @@ C16 a gnd 0.46f
 C17 vdd gnd 4.84f
 .ends aoi21_c_L
 
-* aoi321_c4_L: extracted from layout/mag_t2k60/aoi321_c4.spice (magic, SCN6M_DEEP, caps incl. coupling)
 .subckt aoi321_c4_L a b c d e f y vdd gnd
 M0 y d a_66_8h gnd CMOSN W=1.62e-06 L=1.8e-07 AD=1.361e-12 AS=1.166e-12 PD=6.84e-06 PS=4.68e-06
 M1 a_76_122h a y vdd CMOSP W=2.7e-06 L=1.8e-07 AD=3.402e-12 AS=1.458e-12 PD=1.332e-05 PS=6.48e-06
@@ -392,7 +383,6 @@ C46 e gnd 1.19f
 C47 vdd gnd 2.17f
 .ends aoi321_c4_L
 
-* xor_s_L: extracted from layout/mag_t2k60/xor_s.spice (magic, SCN6M_DEEP, caps incl. coupling)
 .subckt xor_s_L a b bb y vdd gnd
 M0 y a b vdd CMOSP W=1.26e-06 L=1.8e-07 AD=7.614e-13 AS=6.804e-13 PD=3.96e-06 PS=3.6e-06
 M1 y a bb gnd CMOSN W=6.3e-07 L=1.8e-07 AD=4.536e-13 AS=3.402e-13 PD=2.7e-06 PS=2.34e-06
@@ -416,7 +406,6 @@ C14 a gnd 1.69f
 C15 vdd gnd 4.23f
 .ends xor_s_L
 
-* inv_load_L: extracted from layout/mag_t2k60/inv_load.spice (magic, SCN6M_DEEP, caps incl. coupling)
 .subckt inv_load_L in out vdd gnd
 M0 gnd in out gnd CMOSN W=9e-07 L=1.8e-07 AD=4.86e-13 AS=4.86e-13 PD=2.88e-06 PS=2.88e-06
 M1 vdd in out vdd CMOSP W=1.8e-06 L=1.8e-07 AD=9.72e-13 AS=9.72e-13 PD=4.68e-06 PS=4.68e-06
@@ -428,7 +417,6 @@ C4 in gnd 0.37f
 C5 vdd gnd 3.63f
 .ends inv_load_L
 
-* hlff_o_L: extracted from layout/mag_t2k60/hlff_o.spice (magic, SCN6M_DEEP, caps incl. coupling)
 .subckt hlff_o_L d clk q qb vdd gnd
 M0 a_153_98h clk vdd vdd CMOSP W=3.6e-07 L=1.8e-07 AD=1.944e-13 AS=2.673e-12 PD=1.8e-06 PS=1.638e-05
 M1 gnd a_73_58h a_66_8h gnd CMOSN W=1.8e-06 L=1.8e-07 AD=2.43e-12 AS=1.296e-12 PD=1.476e-05 PS=5.04e-06
@@ -517,7 +505,6 @@ C59 qb gnd 1.36f
 C60 vdd gnd 2.67f
 .ends hlff_o_L
 
-* cgate_L: extracted from layout/mag8_simd8_t2/cgate.spice (magic, SCN6M_DEEP, caps incl. coupling)
 .subckt cgate_L c4b mode cin1 cin1b vdd gnd
 M0 gnd c4b cin1 gnd CMOSN W=9e-07 L=1.8e-07 AD=1.037e-12 AS=6.48e-13 PD=6.12e-06 PS=3.24e-06
 M1 a_56_133h c4b vdd vdd CMOSP W=1.71e-06 L=1.8e-07 AD=2.462e-12 AS=2.057e-12 PD=9.72e-06 PS=9.72e-06

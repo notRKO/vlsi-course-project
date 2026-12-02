@@ -1,7 +1,3 @@
-* tgms.sp -- positive-edge TG master-slave flop, same ports as hlff (d clk q qb vdd gnd).
-* Master transparent at clk=0: d -TG1-> m -INV-> mb -INV-> mt, mt -TG2(clocked, weak)-> m.
-* Slave transparent at clk=1, dual rail: mb -TG3-> s, mt -TG4-> sb; weak cross-coupled keeper s/sb.
-* Q = INV(s), Qb = INV(sb): one inverter after the slave TG on both outputs.
 .subckt tgms d clk q qb vdd gnd WT1=10 WM=10 WMP=20 WT3=12 WQN=20 WQP=40 WQBN=20 WQBP=40
 + WCN=8 WCP=16
 Xc clk clkb vdd gnd inv WN={WCN} WP={WCP}
