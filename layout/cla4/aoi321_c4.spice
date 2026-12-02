@@ -1,0 +1,76 @@
+
+.option scale=0.09u
+
+M1000 y d a_66_8# Gnd nfet w=18 l=2
++  ad=168 pd=76 as=144 ps=52
+M1001 a_76_122# a y vdd pfet w=30 l=2
++  ad=420 pd=148 as=180 ps=72
+M1002 a_86_8# b y Gnd nfet w=12 l=2
++  ad=96 pd=40 as=0 ps=0
+M1003 vdd e a_28_122# vdd pfet w=30 l=2
++  ad=420 pd=148 as=660 ps=224
+M1004 gnd c a_86_8# Gnd nfet w=12 l=2
++  ad=192 pd=88 as=0 ps=0
+M1005 a_76_122# c a_28_122# vdd pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1006 gnd a y Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1007 a_56_8# f gnd Gnd nfet w=18 l=2
++  ad=144 pd=52 as=0 ps=0
+M1008 vdd f a_28_122# vdd pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1009 a_28_122# b a_76_122# vdd pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1010 a_66_8# e a_56_8# Gnd nfet w=18 l=2
++  ad=0 pd=0 as=0 ps=0
+M1011 a_28_122# d vdd vdd pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 a_66_8# y 0.03fF
+C1 a_56_8# d 0.01fF
+C2 a a_28_122# 0.37fF
+C3 a f 0.15fF
+C4 a_76_122# c 0.01fF
+C5 a_76_122# a 0.05fF
+C6 a y 0.21fF
+C7 a_28_122# f 0.08fF
+C8 a e 0.21fF
+C9 a_76_122# a_28_122# 0.70fF
+C10 a_28_122# y 0.11fF
+C11 y f 0.08fF
+C12 a_28_122# e 0.15fF
+C13 a_76_122# y 0.32fF
+C14 f e 0.09fF
+C15 y e 0.21fF
+C16 a_56_8# y 0.03fF
+C17 d vdd 0.11fF
+C18 vdd b 0.11fF
+C19 d b 0.01fF
+C20 d a_66_8# 0.01fF
+C21 vdd c 0.11fF
+C22 a vdd 0.11fF
+C23 a_28_122# vdd 0.96fF
+C24 d a 0.20fF
+C25 f vdd 0.11fF
+C26 b c 0.03fF
+C27 y gnd 0.19fF
+C28 a_76_122# vdd 0.33fF
+C29 a b 0.01fF
+C30 y vdd 0.39fF
+C31 d a_28_122# 0.20fF
+C32 d f 0.08fF
+C33 vdd e 0.11fF
+C34 a_28_122# b 0.08fF
+C35 d y 0.48fF
+C36 a_76_122# b 0.01fF
+C37 d e 0.12fF
+C38 gnd Gnd 0.59fF
+C39 a_76_122# Gnd 0.10fF
+C40 y Gnd 0.71fF
+C41 a_28_122# Gnd 0.01fF
+C42 c Gnd 0.48fF
+C43 b Gnd 0.48fF
+C44 a Gnd 0.97fF
+C45 f Gnd 0.45fF
+C46 d Gnd 1.47fF
+C47 e Gnd 1.19fF
+C48 vdd Gnd 2.17fF
