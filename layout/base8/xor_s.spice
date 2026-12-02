@@ -1,0 +1,28 @@
+
+.option scale=0.09u
+
+M1000 y a b vdd pfet w=14 l=2
++  ad=94 pd=44 as=84 ps=40
+M1001 y a bb Gnd nfet w=7 l=2
++  ad=56 pd=30 as=42 ps=26
+M1002 a bb y Gnd nfet w=7 l=2
++  ad=42 pd=26 as=0 ps=0
+M1003 a b y vdd pfet w=5 l=2
++  ad=30 pd=22 as=0 ps=0
+C0 vdd a 0.68fF
+C1 y a 0.57fF
+C2 gnd bb 0.04fF
+C3 y bb 0.24fF
+C4 vdd b 0.51fF
+C5 bb a 0.22fF
+C6 y b 0.41fF
+C7 gnd y 0.04fF
+C8 vdd y 0.28fF
+C9 b a 0.18fF
+C10 gnd a 0.04fF
+C11 gnd Gnd 0.33fF **FLOATING
+C12 bb Gnd 0.01fF
+C13 y Gnd 0.01fF
+C14 b Gnd 0.03fF
+C15 a Gnd 1.69fF
+C16 vdd Gnd 4.23fF
