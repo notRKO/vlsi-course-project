@@ -1,0 +1,54 @@
+
+.option scale=0.09u
+
+M1000 gnd c4b cin1 Gnd nfet w=10 l=2
++  ad=128 pd=68 as=80 ps=36
+M1001 a_56_133# c4b vdd vdd pfet w=19 l=2
++  ad=304 pd=108 as=254 ps=108
+M1002 vdd c4b a_56_133# vdd pfet w=19 l=2
++  ad=0 pd=0 as=0 ps=0
+M1003 a_43_68# mode gnd Gnd nfet w=4 l=2
++  ad=24 pd=20 as=0 ps=0
+M1004 a_43_68# mode vdd vdd pfet w=8 l=2
++  ad=48 pd=28 as=0 ps=0
+M1005 a_56_133# mode cin1 vdd pfet w=19 l=2
++  ad=0 pd=0 as=152 ps=54
+M1006 c4b a_43_68# cin1b Gnd nfet w=7 l=2
++  ad=42 pd=26 as=42 ps=26
+M1007 cin1b mode c4b vdd pfet w=7 l=2
++  ad=52 pd=30 as=42 ps=26
+M1008 cin1 mode a_56_133# vdd pfet w=19 l=2
++  ad=0 pd=0 as=0 ps=0
+M1009 vdd a_43_68# cin1b vdd pfet w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1010 cin1 mode gnd Gnd nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 cin1b vdd 0.54fF
+C1 gnd cin1b 0.04fF
+C2 mode a_43_68# 0.33fF
+C3 mode c4b 0.92fF
+C4 cin1 mode 0.23fF
+C5 c4b a_43_68# 0.47fF
+C6 mode vdd 1.03fF
+C7 cin1 a_43_68# 0.14fF
+C8 cin1 c4b 0.25fF
+C9 a_43_68# vdd 0.76fF
+C10 gnd a_43_68# 0.07fF
+C11 c4b vdd 0.58fF
+C12 gnd c4b 0.11fF
+C13 cin1 vdd 0.34fF
+C14 cin1 gnd 0.14fF
+C15 mode a_56_133# 0.26fF
+C16 mode cin1b 0.01fF
+C17 a_56_133# c4b 0.03fF
+C18 cin1 a_56_133# 0.47fF
+C19 cin1b c4b 0.30fF
+C20 a_56_133# vdd 0.32fF
+C21 gnd Gnd 0.59fF
+C22 cin1 Gnd 0.01fF
+C23 a_56_133# Gnd 0.00fF
+C24 cin1b Gnd 0.20fF
+C25 c4b Gnd 0.01fF
+C26 a_43_68# Gnd 2.23fF
+C27 mode Gnd 1.81fF
+C28 vdd Gnd 2.14fF
